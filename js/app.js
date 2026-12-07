@@ -1,2 +1,2 @@
-const text = document.getElementById("text");
-text.innerText = "Heyyyyyyyyyyyyyyy!";
+const textOne = document.getElementById("text");
+textOne.innerText = "Heyyyyyyyyyyyyyyy!";
