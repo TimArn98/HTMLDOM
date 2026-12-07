@@ -1,5 +1,6 @@
 // core variables
 let count = 0;
+let increasePerClick = 10;
 
 //references
 const textOne = document.getElementById("text");
@@ -10,7 +11,7 @@ const button = document.getElementById("button0");
 button.addEventListener("click",() => {
   //code runs here when button is clicked
   changeText()
-  increaseNumber()
+  increaseNumber(increasePerClick);
   updateNumber()
 })
 
@@ -19,14 +20,14 @@ function updateNumber () {
   textOne.innerText = count.toString();
 }
 
-function increaseNumber() {
-  count++;
+function increaseNumber(increment) {
+  count += increment;
 }
 
 function changeText () {
-  button.innerText = "Ouch!";
+  button.innerText = "The number goes up!";
 }
 
 
 textOne.innerText = "This text is red";
-textOne.style.color = "indigo";
+textOne.style.color = "red";
